@@ -16,6 +16,8 @@ from detector import DetectionService
 from face_auth import FaceAuthService
 from telegram_alert import TelegramAlertService
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Raspberry Pi Vision Backend", version="1.0.0")
 
 app.add_middleware(
